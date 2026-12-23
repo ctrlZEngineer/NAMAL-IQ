@@ -1,35 +1,77 @@
-# NAMAL IQ — Campus Helpdesk Built on Data Structures & Algorithms
+<div align="center">
 
-**NAMAL IQ** is a locally hosted web helpdesk for **Namal University, Mianwali** that answers student and applicant questions about admissions, fees, scholarships, hostels, transport, the library, academics, and IT services.
+# NAMAL IQ
 
-Instead of relying on a language model or scanning records linearly, NAMAL IQ uses custom Python implementations of core data structures to normalize English and Roman Urdu queries, resolve broader concepts through a directed graph, rank candidate answers, and queue unverified questions for administrators rather than guessing.
+<h1>NAMAL IQ</h1>
+
+<p><strong>A Locally Hosted Campus Helpdesk Built on Data Structures &amp; Algorithms</strong></p>
+
+<p><code>Python 3.12+</code> &nbsp; |&nbsp; <code>FastAPI 0.115.6</code> &nbsp; |&nbsp; <code>8 Custom Data Structures</code> &nbsp; |&nbsp; <code>7/7 Tests Passing</code> &nbsp; |&nbsp; <code>Namal University, Mianwali</code></p>
+
+</div>
 
 ---
 
-## Features
+**NAMAL IQ** is a locally hosted web helpdesk for **Namal University, Mianwali** that answers student and applicant questions about admissions, fees, scholarships, hostels, transport, the library, academics, and IT services.
 
-- **Verified Q&A Retrieval:** Searches 110 curated records using weighted token matching, light stemming, synonym mapping (including Roman Urdu terms), and typo recovery.
-- **No Guessing (Triage Queue):** Refuses unrelated answers when no candidate clears the confidence threshold (`0.55`) and logs unanswered questions in a priority-ordered administrator queue.
-- **Live Autocomplete & Concept Resolution:** Prefix suggestions powered by a Trie, and upward BFS on a directed concept graph (e.g., `cat → pet → animal`).
-- **Admin Dashboard & Undo:** Add, edit, delete, and dismiss records safely with atomic JSON persistence and LIFO stack-based undo.
-- **Live Data Structures & Benchmark View:** Inspect internal structure states and run performance scaling tests directly from the browser.
+Instead of relying on a language model or scanning records linearly, NAMAL IQ uses **8 custom Python data structures** to normalize English and Roman Urdu queries, resolve broader concepts through a directed graph, rank candidate answers, and queue unverified questions for administrators rather than guessing.
+
+---
+
+## Key Features
+
+- **Verified Q&A Retrieval:** Searches **110 curated records** using weighted token matching, light stemming, synonym mapping (including Roman Urdu terms like *wazifa* and *kitni*), and typo recovery.
+- **No Guessing (Smart Triage Queue):** Refuses unrelated answers when no candidate clears the `0.55` confidence threshold and forwards unanswered questions to a priority-ordered administrator queue.
+- **Live Autocomplete & Concept Graph:** Prefix suggestions powered by a **Trie**, plus upward BFS on a directed concept graph (e.g., `cat → pet → animal`).
+- **Admin Dashboard & Undo Stack:** Add, edit, delete, and dismiss records with safe atomic JSON persistence and LIFO stack-based undo.
+- **Live DSA & Benchmark View:** Inspect internal structure states and run scaling benchmarks directly from the browser.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    UI["Web Interface (HTML, CSS, JS)"] --> API["FastAPI Routes (src/app.py)"]
+    API --> SVC["Service Layer (src/service.py)"]
+    SVC --> C["Concepts (Directed Graph)"]
+    SVC --> S["Search Engine (Min-Heap Ranking)"]
+    SVC --> T["Triage (Queue + Min-Heap)"]
+    C & S & T --> KB["Knowledge Base & Storage\nHash Tables | BST | Trie | Atomic JSON"]
+```
 
 ---
 
 ## Data Structures Used
 
-All eight core structures live in `src/structures/` (452 lines of Python):
+All eight core structures are implemented from scratch inside `src/structures/` (452 lines of Python):
 
-| Structure | File | Role in NAMAL IQ |
-| --- | --- | --- |
-| Hash Table (chaining) | `hash_table.py` | Record lookup by ID; question-word and answer-word inverted indexes |
-| Binary Search Tree | `bst.py` | Normalized question storage, sorted traversal, duplicate detection |
-| Trie | `trie.py` | Prefix-based autocomplete suggestions |
-| Singly Linked List | `linked_list.py` | Per-session chat history (last 10 turns) |
-| Queue (linked) | `fifo_queue.py` | Unanswered questions in arrival order (FIFO) |
-| Min-Heap | `min_heap.py` | Top-5 search ranking and triage priority ordering |
-| Stack | `stack.py` | Administrator undo history (LIFO) |
-| Graph (Directed / Undirected) | `graph.py` | Concept hierarchy upward BFS; shortest-path benchmark |
+| Structure | File | Role in NAMAL IQ | Key Complexity (Avg) |
+| --- | --- | --- | :---: |
+| Hash Table (chaining) | `hash_table.py` | Record lookup by ID; question & answer inverted indexes | `O(1)` lookup / insert |
+| Binary Search Tree | `bst.py` | Normalized question storage, sorted order, duplicate check | `O(log k)` search |
+| Trie | `trie.py` | Prefix-based live autocomplete suggestions | `O(m)` insert |
+| Singly Linked List | `linked_list.py` | Per-session chat history (last 10 turns) | `O(1)` append / evict |
+| Queue (linked) | `fifo_queue.py` | Unanswered questions in arrival order (FIFO) | `O(1)` enqueue / dequeue |
+| Min-Heap | `min_heap.py` | Top-5 search ranking & triage priority ordering | `O(log k)` push / pop |
+| Stack | `stack.py` | Administrator undo history (LIFO) | `O(1)` amortized |
+| Graph (Directed / Undirected) | `graph.py` | Concept hierarchy upward BFS; shortest-path benchmark | `O(V + E)` BFS |
+
+---
+
+## Performance Snapshot
+
+Measured with `time.perf_counter` on shuffled string keys (Python 3.12, median of 5 runs):
+
+| Operation (`n = 20,000` keys) | Time |
+| --- | :---: |
+| Hash Table: find all `n` keys | **15.25 ms** |
+| BST: find all `n` keys (shuffled) | **15.93 ms** |
+| Plain list: find all `n` keys (linear baseline) | **1,395.95 ms** |
+| Trie: 100 prefix searches (top 20 matches each) | **1.74 ms** |
+| Single end-to-end helpdesk query (110 real records) | **1.40 ms** |
+
+> On the live dataset of 110 records, the Hash Table uses **64 buckets** (longest chain: **6**) and the BST holds **110 nodes** at height **14**.
 
 ---
 
@@ -39,7 +81,7 @@ All eight core structures live in `src/structures/` (452 lines of Python):
 NAMAL-IQ/
 ├── main.py                  # Start-up and first-run admin setup
 ├── requirements.txt         # FastAPI, Starlette, Uvicorn, Pydantic
-├── README.md
+├── Readme.md
 ├── data/
 │   ├── knowledge_base.json  # 110 verified Q&A records
 │   ├── campus_graph.json    # Office contact labels and campus paths
@@ -68,7 +110,7 @@ NAMAL-IQ/
 ## Setup & Run (Windows PowerShell)
 
 ```powershell
-git clone <YOUR_GITHUB_REPO_URL>
+git clone [https://github.com/ctrlZEngineer/NAMAL-IQ.git](https://github.com/ctrlZEngineer/NAMAL-IQ.git)
 cd NAMAL-IQ
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -90,7 +132,7 @@ Set-ExecutionPolicy -Scope Process RemoteSigned
 
 ## Running Tests
 
-Run the automated test suite (7 tests covering retrieval, index sync, undo, triage, concept rules, and BST deletion):
+Run the automated test suite (7 tests covering retrieval, index synchronization, undo, triage, concept rules, and BST deletion):
 
 ```powershell
 python -m unittest discover tests -v
@@ -109,7 +151,7 @@ python -m unittest discover tests -v
 
 ## Limitations
 
-- Keyword matching is not a language model and may miss unusual phrasing or negations.
+- Keyword matching is not a language model and may miss unusual phrasing or negations (`14/20` on the unseen test set).
 - The Binary Search Tree is not self-balancing; sorted insertions can degrade height to `O(n)`.
 - Chat history, undo history, and active login tokens are stored in memory and reset on server restart.
 - Fees and admission deadlines are sourced from `namal.edu.pk` and the 2026–27 Student Handbook and should be re-verified each admission cycle.
@@ -121,7 +163,7 @@ python -m unittest discover tests -v
 **Department of Computer Science — Namal University, Mianwali**
 
 | S. No. | Name | Roll Number |
-| --- | --- | --- |
+| :---: | --- | :---: |
 | 1 | Adeel Ahmad Subhani | NUM-BSCS-2025-02 |
 | 2 | Muhammad Abubakar | NUM-BSCS-2025-28 |
 | 3 | Talha Nawaz | NUM-BSCS-2025-58 |
@@ -134,4 +176,4 @@ python -m unittest discover tests -v
 
 This project was developed with the assistance of **Claude (Anthropic)** and **Gemini (Google)** for implementation, search-matching refinement, testing, performance benchmarking, and documentation. All source code, data structures, test results, and report contents have been reviewed, understood, run, and verified by the group members.
 
-Data sources include the official Namal University website (`namal.edu.pk`) and the 2026–27 Student Handbook.
+Data sources include the official Namal University website ([namal.edu.pk](https://namal.edu.pk)) and the 2026–27 Student Handbook.
