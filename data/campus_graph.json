@@ -1,0 +1,82 @@
+{
+  "note": "Sample layout for demonstration, not a surveyed campus map.",
+  "places": {
+    "main_gate": "Main Gate",
+    "admin_block": "Administration Block",
+    "admissions": "Admissions Office",
+    "sso": "Student Support Office",
+    "finance": "Finance Office",
+    "exams": "Examination Office",
+    "academic_block": "Academic Block",
+    "library": "Library",
+    "itsc": "IT Support Centre",
+    "labs": "Computer Labs",
+    "cafeteria": "Cafeteria and Grounds",
+    "dispensary": "Dispensary",
+    "transport": "Transport Stop",
+    "hostel": "Chagda Hostels",
+    "city": "Mianwali City"
+  },
+  "paths": [
+    [
+      "main_gate",
+      "admin_block"
+    ],
+    [
+      "main_gate",
+      "transport"
+    ],
+    [
+      "admin_block",
+      "admissions"
+    ],
+    [
+      "admin_block",
+      "sso"
+    ],
+    [
+      "admin_block",
+      "finance"
+    ],
+    [
+      "admin_block",
+      "exams"
+    ],
+    [
+      "admin_block",
+      "academic_block"
+    ],
+    [
+      "academic_block",
+      "library"
+    ],
+    [
+      "academic_block",
+      "labs"
+    ],
+    [
+      "labs",
+      "itsc"
+    ],
+    [
+      "academic_block",
+      "cafeteria"
+    ],
+    [
+      "cafeteria",
+      "dispensary"
+    ],
+    [
+      "library",
+      "cafeteria"
+    ],
+    [
+      "transport",
+      "hostel"
+    ],
+    [
+      "transport",
+      "city"
+    ]
+  ]
+}

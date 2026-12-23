@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "question": "is there a swimming pool?",
+    "times_asked": 2,
+    "asked_at": "2026-12-23 10:15"
+  },
+  {
+    "id": 2,
+    "question": "Is there a gym for dogs?",
+    "times_asked": 2,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 3,
+    "question": "Is there a cinema inside library?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 4,
+    "question": "Do you have a helipad?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 5,
+    "question": "Can I bring my pet cat to hostel?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 6,
+    "question": "Who won the cricket match yesterday?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 7,
+    "question": "What is the weather in Mianwali today?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  },
+  {
+    "id": 8,
+    "question": "Is there a metro train on campus?",
+    "times_asked": 1,
+    "asked_at": "2026-12-23 12:21"
+  }
+]

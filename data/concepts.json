@@ -1,0 +1,119 @@
+{
+  "is_a": {
+    "pet": [
+      "cat",
+      "dog",
+      "kitten",
+      "puppy",
+      "parrot",
+      "rabbit",
+      "bird",
+      "hamster"
+    ],
+    "animal": [
+      "pet"
+    ],
+    "appliance": [
+      "heater",
+      "iron",
+      "kettle",
+      "stove",
+      "rod",
+      "microwave",
+      "fridge",
+      "cooler",
+      "geyser"
+    ],
+    "smoking": [
+      "cigarette",
+      "vape",
+      "sheesha"
+    ],
+    "vehicle": [
+      "car",
+      "bike",
+      "motorcycle",
+      "motorbike"
+    ],
+    "parking": [
+      "vehicle"
+    ]
+  },
+  "unverified": {
+    "pet": [
+      "pets and animals",
+      "hostel"
+    ],
+    "animal": [
+      "pets and animals",
+      "sso"
+    ],
+    "smoking": [
+      "smoking",
+      "sso"
+    ],
+    "parking": [
+      "vehicles and parking",
+      "admin_block"
+    ],
+    "appliance": [
+      "this appliance",
+      "hostel"
+    ],
+    "dresscode": [
+      "dress code",
+      "sso"
+    ],
+    "pool": [
+      "a swimming pool",
+      "sso"
+    ],
+    "job": [
+      "student jobs",
+      "sso"
+    ],
+    "atm": [
+      "a bank or ATM on campus",
+      "finance"
+    ]
+  },
+  "defaults": {
+    "fee": "KB011",
+    "scholarship": "KB013",
+    "hostel": "KB018",
+    "admission": "KB002",
+    "transport": "KB021",
+    "library": "KB023",
+    "cgpa": "KB031"
+  },
+  "not_offered": {
+    "record": "KB001",
+    "names": [
+      "ai",
+      "artificial intelligence",
+      "software engineering",
+      "data science",
+      "cyber security",
+      "mbbs",
+      "medical degree",
+      "civil engineering",
+      "mechanical engineering"
+    ]
+  },
+  "phrases": {
+    "dress code": "dresscode",
+    "swimming pool": "pool",
+    "part time job": "job"
+  },
+  "qualifiers": [
+    "girl",
+    "boy",
+    "female",
+    "male",
+    "student"
+  ],
+  "small_talk": {
+    "hello|hi|hey|salam|assalam o alaikum|assalamualaikum|aoa": "Walaikum assalam! Ask me anything about Namal admissions, fees, hostels, transport or academics.",
+    "thanks|thank you|shukriya|jazakallah|ok thanks": "You are welcome!"
+  }
+}

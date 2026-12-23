@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "KB001",
+    "question": "Which programs does Namal University offer?",
+    "answer": "Namal offers four 4-year undergraduate programs: BS Computer Science, BS Electrical Engineering, BS Mathematics and Bachelor of Business Administration (BBA).",
+    "topic": "Programs",
+    "keywords": [
+      "program",
+      "degree",
+      "department",
+      "course",
+      "offer",
+      "bs",
+      "bba"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB002",
+    "question": "How do I apply for admission?",
+    "answer": "Apply online at https://admissions.namal.edu.pk with a valid email address. Paper applications are not accepted.",
+    "topic": "Admissions",
+    "keywords": [
+      "apply",
+      "admission",
+      "online",
+      "portal",
+      "form"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB003",
+    "question": "What is the eligibility criteria for admission?",
+    "answer": "At least 70% marks in Intermediate or equivalent and at least 33% in the relevant entry test. Result-awaiting students can apply on first-year marks (conditional admission). O/A Level and foreign qualifications need IBCC equivalence.",
+    "topic": "Admissions",
+    "keywords": [
+      "eligibility",
+      "criteria",
+      "minimum",
+      "marks",
+      "percentage",
+      "requirement",
+      "admission"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB004",
+    "question": "What is the last date to apply?",
+    "answer": "The FAQ page on namal.edu.pk lists July 31, 2027 as the online application deadline. Check the website for any change.",
+    "topic": "Admissions",
+    "keywords": [
+      "last",
+      "date",
+      "deadline",
+      "apply",
+      "closing",
+      "admission"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB005",
+    "question": "How is the aggregate merit calculated?",
+    "answer": "Aggregate merit = 10% Matric + 50% Intermediate (first-year or complete) + 40% entry test.",
+    "topic": "Admissions",
+    "keywords": [
+      "merit",
+      "aggregate",
+      "formula",
+      "calculation",
+      "weightage"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB006",
+    "question": "Which entry tests are accepted?",
+    "answer": "NTS NAT is accepted (NAT group depends on the program). Any other test accepted by the relevant regulatory body (PEC/HEC) is also acceptable. Minimum 33% is required.",
+    "topic": "Admissions",
+    "keywords": [
+      "entry",
+      "test",
+      "nat",
+      "nts",
+      "ecat",
+      "net",
+      "accepted"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB007",
+    "question": "Which documents are required for the admission application?",
+    "answer": "Passport-size photo, CNIC/B-Form, Matric result, Intermediate result, entry test result card, and disability certificate if any.",
+    "topic": "Admissions",
+    "keywords": [
+      "documents",
+      "required",
+      "cnic",
+      "photo",
+      "certificate",
+      "admission"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB008",
+    "question": "How many seats are available in each program?",
+    "answer": "Each program offers 50 seats (200 in total), on open merit with no quota.",
+    "topic": "Admissions",
+    "keywords": [
+      "seats",
+      "quota",
+      "available",
+      "intake"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB009",
+    "question": "Can pre-medical or ICS students apply for Electrical Engineering or Computer Science?",
+    "answer": "ICS students can apply for BS Electrical Engineering. Pre-medical students can apply for BS Electrical Engineering and BS Computer Science, subject to the regulatory body's minimum criteria.",
+    "topic": "Admissions",
+    "keywords": [
+      "pre-medical",
+      "ics",
+      "eligible",
+      "electrical",
+      "computer",
+      "science"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB010",
+    "question": "What is the application processing fee?",
+    "answer": "A non-refundable fee of Rs. 1,000, paid through 1Bill using the ID generated in the application form.",
+    "topic": "Fees",
+    "keywords": [
+      "application",
+      "processing",
+      "fee",
+      "payment",
+      "1bill"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB011",
+    "question": "What is the tuition fee and other charges?",
+    "answer": "Tuition: Rs. 525,000 per year. Exam and lab fee: Rs. 15,000 per year. Admission fee: Rs. 15,000 (one time). Admission security: Rs. 10,000 (refundable). Scholarships are available.",
+    "topic": "Fees",
+    "keywords": [
+      "tuition",
+      "fee",
+      "charges",
+      "cost",
+      "structure",
+      "semester",
+      "annual"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB012",
+    "question": "Can the tuition fee be paid in instalments?",
+    "answer": "Yes, four instalments of 25% each: before Fall (September), before Fall mid-term (November), before Spring (February) and before Spring mid-term (April).",
+    "topic": "Fees",
+    "keywords": [
+      "instalment",
+      "installment",
+      "payment",
+      "schedule",
+      "tuition",
+      "due"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB013",
+    "question": "Which scholarships and financial aid are available?",
+    "answer": "Elite 90 Scholarship (100% tuition waiver for high achievers), Need Cum Merit Scholarship (up to 100% tuition waiver) and special incentives for eligible candidates.",
+    "topic": "Scholarships",
+    "keywords": [
+      "scholarship",
+      "financial",
+      "aid",
+      "support",
+      "waiver",
+      "assistance"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB014",
+    "question": "What is the Elite 90 Scholarship?",
+    "answer": "A 100% tuition fee waiver. The website requires 90% or above in Matric and Intermediate (first-year or complete) and at least 50% in the admission test. Other fees are still payable.",
+    "topic": "Scholarships",
+    "keywords": [
+      "elite",
+      "90",
+      "high",
+      "achiever",
+      "merit",
+      "scholarship"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB015",
+    "question": "How does the Need Cum Merit Scholarship work?",
+    "answer": "Up to 100% tuition waiver based on merit and assessed financial need. Submit the financial support form with income and expense proofs; there is an interview. The Namal Scholarship Committee decides.",
+    "topic": "Scholarships",
+    "keywords": [
+      "need",
+      "based",
+      "merit",
+      "financial",
+      "support",
+      "form",
+      "interview"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB016",
+    "question": "What are the conditions to keep a scholarship?",
+    "answer": "Minimum CGPA 2.75 (Elite 90) or 2.20 (Need Cum Merit), at least 75% attendance and good conduct. Support continues for four years while conditions are met.",
+    "topic": "Scholarships",
+    "keywords": [
+      "scholarship",
+      "condition",
+      "continue",
+      "cgpa",
+      "lose",
+      "terminate"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB017",
+    "question": "Is there any special waiver for students from Balochistan or Ex-FATA?",
+    "answer": "Yes, 100% waiver of admission fee and admission security for candidates from the former FATA and Balochistan.",
+    "topic": "Scholarships",
+    "keywords": [
+      "balochistan",
+      "fata",
+      "waiver",
+      "special",
+      "incentive"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB018",
+    "question": "Is hostel accommodation available?",
+    "answer": "Yes, separate hostels for male and female students, currently at Chagda, with mess, Wi-Fi, generator backup, laundry, gym and 24/7 security.",
+    "topic": "Hostel",
+    "keywords": [
+      "hostel",
+      "accommodation",
+      "boarding",
+      "residence",
+      "boys",
+      "girls"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB019",
+    "question": "What is the hostel fee?",
+    "answer": "Per year on sharing basis: Rs. 30,000 for male and Rs. 20,000 for female students, plus Rs. 10,000 refundable hostel security.",
+    "topic": "Hostel",
+    "keywords": [
+      "hostel",
+      "fee",
+      "charges",
+      "cost",
+      "security"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB020",
+    "question": "What sports and campus life facilities are there?",
+    "answer": "Cricket and football grounds, badminton, volleyball, table tennis, gymnasium, common room and student societies.",
+    "topic": "Campus Life",
+    "keywords": [
+      "sports",
+      "cricket",
+      "football",
+      "gym",
+      "societies",
+      "activities",
+      "facilities"
+    ],
+    "node": "cafeteria",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB021",
+    "question": "Is transport available for students?",
+    "answer": "Yes. A free shuttle runs between campus and the hostels, there is a weekend service from Chagda, and transport is provided for day scholars from Mianwali city.",
+    "topic": "Transport",
+    "keywords": [
+      "transport",
+      "bus",
+      "shuttle",
+      "pick",
+      "drop",
+      "day",
+      "scholar"
+    ],
+    "node": "transport",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB022",
+    "question": "What health services are available?",
+    "answer": "A part-time doctor, a full-time dispenser, small dispensaries on campus and at Chagda hostel, and a 24/7 ambulance for serious cases.",
+    "topic": "Campus Life",
+    "keywords": [
+      "health",
+      "doctor",
+      "medical",
+      "dispensary",
+      "ambulance",
+      "sick"
+    ],
+    "node": "dispensary",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB023",
+    "question": "What does the library offer?",
+    "answer": "Over 15,000 books, international journals, HEC Digital Library access and Turnitin. Website: library.namal.edu.pk, email: library@namal.edu.pk.",
+    "topic": "Library",
+    "keywords": [
+      "library",
+      "book",
+      "journal",
+      "turnitin",
+      "digital"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB024",
+    "question": "How many books can I borrow from the library?",
+    "answer": "5 books for 14 days, plus 2 book bank books for the whole semester. The overdue fine for a normal book is Rs. 10 per day.",
+    "topic": "Library",
+    "keywords": [
+      "borrow",
+      "issue",
+      "book",
+      "fine",
+      "overdue",
+      "return"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB025",
+    "question": "How do I get IT support or reset my network password?",
+    "answer": "Visit the IT Support Centre (ITSC) on the main campus, email ITSC@namal.edu.pk or call extension 166. ITSC staff can reset forgotten passwords.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "itsc",
+      "it",
+      "support",
+      "password",
+      "reset",
+      "account",
+      "email",
+      "wifi",
+      "login"
+    ],
+    "node": "itsc",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB026",
+    "question": "Is Wi-Fi and internet available?",
+    "answer": "Yes. Internet comes through PERN and PTCL and is shared over campus Wi-Fi; hostels also have Wi-Fi.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "wifi",
+      "internet",
+      "network",
+      "pern",
+      "ptcl"
+    ],
+    "node": "itsc",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB027",
+    "question": "What computer labs are available?",
+    "answer": "Ten labs with more than 300 computers, connected to the campus network.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "computer",
+      "lab",
+      "pc",
+      "system"
+    ],
+    "node": "labs",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB028",
+    "question": "What is the Student Support Office (SSO)?",
+    "answer": "SSO, in the Registrar office, is the first point of contact for students: records, registration numbers, student cards and scholarship counselling. Phone 0459-236995 Ext. 130.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "sso",
+      "student",
+      "support",
+      "office",
+      "card",
+      "registration",
+      "records"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB029",
+    "question": "What online portals does Namal use?",
+    "answer": "Admissions: admissions.namal.edu.pk. E-Portal: eportal.namal.edu.pk. Library: library.namal.edu.pk.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "portal",
+      "eportal",
+      "online",
+      "website",
+      "login"
+    ],
+    "node": "itsc",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB030",
+    "question": "What is the attendance policy?",
+    "answer": "75% attendance is mandatory in each course; otherwise you cannot sit the final exam. The Rector may relax up to 10% in unforeseen situations.",
+    "topic": "Academics",
+    "keywords": [
+      "attendance",
+      "policy",
+      "75",
+      "percent",
+      "short",
+      "absent"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB031",
+    "question": "When is a student put on warning or probation?",
+    "answer": "Academic warning: semester GPA below 2.30 or CGPA below 2.50. Probation: CGPA below 2.00; a third probation leads to separation from the program.",
+    "topic": "Academics",
+    "keywords": [
+      "probation",
+      "warning",
+      "gpa",
+      "cgpa",
+      "deficiency"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB032",
+    "question": "How can I contact the examination office?",
+    "answer": "Office of the Controller of Examinations: exams@namal.edu.pk, phone 0459-236995 Ext. 105 or 131.",
+    "topic": "Academics",
+    "keywords": [
+      "exam",
+      "examination",
+      "transcript",
+      "result",
+      "degree",
+      "controller"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB033",
+    "question": "Where is Namal University located?",
+    "answer": "30 km Talagang Road, Mianwali 42250, near Namal Lake. It is about 100 km from the motorway via Balkassar and 60 km via the CPEC Kot Belian interchange.",
+    "topic": "Contact",
+    "keywords": [
+      "location",
+      "address",
+      "where",
+      "situated",
+      "reach",
+      "map",
+      "mianwali"
+    ],
+    "node": "main_gate",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB034",
+    "question": "How can I contact Namal University?",
+    "answer": "Admissions: admissions@namal.edu.pk, 0459-236995 Ext. 107, 218-221, mobile/WhatsApp 0300-9236995 (Mon-Fri, 9 AM to 5 PM). General: info@namal.edu.pk.",
+    "topic": "Contact",
+    "keywords": [
+      "contact",
+      "phone",
+      "number",
+      "email",
+      "whatsapp",
+      "call",
+      "helpline"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB035",
+    "question": "Is Namal University recognized by HEC and accredited?",
+    "answer": "Yes, Namal is HEC recognized; relevant programs are accredited by PEC and NCEAC.",
+    "topic": "Programs",
+    "keywords": [
+      "hec",
+      "recognized",
+      "accredited",
+      "pec",
+      "nceac"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB036",
+    "question": "Does Namal University offer Spring admissions or only Fall admissions?",
+    "answer": "Undergraduate admissions normally open once a year for the Fall semester. Always verify the latest admission cycle schedule at admissions.namal.edu.pk.",
+    "topic": "Admissions",
+    "keywords": [
+      "spring",
+      "fall",
+      "intake",
+      "semester",
+      "cycle",
+      "admission"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB037",
+    "question": "Can I apply on a gap year or with previous Intermediate results?",
+    "answer": "Yes, candidates who passed Intermediate in earlier years can apply as long as they meet the minimum 70% marks and entry test criteria. Check the current admission policy for any year limit.",
+    "topic": "Admissions",
+    "keywords": [
+      "gap",
+      "year",
+      "previous",
+      "old",
+      "result",
+      "repeater",
+      "apply"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB038",
+    "question": "Are O Level and A Level students eligible for admission?",
+    "answer": "Yes, O/A Level and other foreign qualification holders are eligible if they obtain an IBCC equivalence certificate meeting at least 70% marks and pass an accepted entry test with at least 33%.",
+    "topic": "Admissions",
+    "keywords": [
+      "olevel",
+      "alevel",
+      "o-level",
+      "a-level",
+      "ibcc",
+      "equivalence",
+      "cambridge",
+      "foreign"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB039",
+    "question": "What happens if I am awaiting my Intermediate Part 2 result?",
+    "answer": "Result-awaiting candidates can apply using their Intermediate Part 1 marks for conditional admission. Final admission is confirmed only after submitting the complete result meeting eligibility criteria.",
+    "topic": "Admissions",
+    "keywords": [
+      "result",
+      "awaiting",
+      "conditional",
+      "part1",
+      "first-year",
+      "intermediate"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB040",
+    "question": "Which NTS NAT group should I take for my chosen program?",
+    "answer": "Take NAT-IE for Engineering or CS (with pre-engineering), NAT-ICS for ICS applicants, NAT-IM for pre-medical applicants where eligible, and NAT-ICOM/Arts or general as listed on the admissions portal for BBA.",
+    "topic": "Admissions",
+    "keywords": [
+      "nts",
+      "nat",
+      "group",
+      "nat-ie",
+      "nat-ics",
+      "nat-im",
+      "entry",
+      "test"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB041",
+    "question": "How will I know if I am selected on the merit list?",
+    "answer": "Merit lists are published on the admissions portal and university website, and selected candidates receive an email/SMS notification with fee submission deadlines and joining instructions.",
+    "topic": "Admissions",
+    "keywords": [
+      "merit",
+      "list",
+      "selected",
+      "offer",
+      "letter",
+      "joining",
+      "notification"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB042",
+    "question": "Can I transfer or migrate to Namal University from another university?",
+    "answer": "Credit transfer/migration requests are evaluated case by case depending on seat availability, HEC recognition of the previous institution, course equivalence, and minimum GPA requirements. Contact the Admissions Office.",
+    "topic": "Admissions",
+    "keywords": [
+      "transfer",
+      "migration",
+      "migrate",
+      "credit",
+      "another",
+      "university"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB043",
+    "question": "Can I apply for more than one undergraduate program?",
+    "answer": "Applicants can normally list program preferences in the online application portal according to their eligibility. Check the application instructions on admissions.namal.edu.pk for the current cycle.",
+    "topic": "Admissions",
+    "keywords": [
+      "multiple",
+      "preference",
+      "choice",
+      "two",
+      "programs",
+      "apply"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB044",
+    "question": "Is there an admission interview after the merit list?",
+    "answer": "Admission is strictly merit-based using the aggregate formula. However, candidates applying for Need Cum Merit Scholarships are invited for a financial aid assessment interview.",
+    "topic": "Admissions",
+    "keywords": [
+      "interview",
+      "admission",
+      "selection",
+      "viva",
+      "merit"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB045",
+    "question": "Do I need attested documents at the time of joining?",
+    "answer": "Yes, after securing admission, students must submit verified/attested copies of Matric, Intermediate/IBCC equivalence certificates, CNIC/B-Form, and original migration/NOC documents if applicable.",
+    "topic": "Admissions",
+    "keywords": [
+      "attested",
+      "documents",
+      "joining",
+      "verification",
+      "noc",
+      "original"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB046",
+    "question": "Are there reserved seats or sports quotas in admission?",
+    "answer": "Namal University awards admission on open merit without regional or sports quotas. However, special fee waivers are available for eligible students from Balochistan and Ex-FATA.",
+    "topic": "Admissions",
+    "keywords": [
+      "quota",
+      "reserved",
+      "sports",
+      "open",
+      "merit",
+      "regional"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB047",
+    "question": "What is the age limit for undergraduate admission?",
+    "answer": "The official FAQ does not impose a strict upper age limit for undergraduate admission as long as academic and entry test requirements are met. Confirm any program-specific rules with Admissions.",
+    "topic": "Admissions",
+    "keywords": [
+      "age",
+      "limit",
+      "old",
+      "requirement",
+      "admission"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB048",
+    "question": "What does the BS Computer Science program cover?",
+    "answer": "BS Computer Science is a 4-year NCEAC-accredited degree covering programming, data structures, algorithms, databases, software engineering, computer architecture, AI/machine learning, and a Final Year Project.",
+    "topic": "Programs",
+    "keywords": [
+      "computer",
+      "science",
+      "cs",
+      "bscs",
+      "software",
+      "ai",
+      "programming",
+      "curriculum"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB049",
+    "question": "What does the BS Electrical Engineering program cover?",
+    "answer": "BS Electrical Engineering is a 4-year PEC-accredited degree covering circuit analysis, electronics, signals and systems, power engineering, control systems, communications, labs, and a Capstone Design Project.",
+    "topic": "Programs",
+    "keywords": [
+      "electrical",
+      "engineering",
+      "ee",
+      "bsee",
+      "power",
+      "electronics",
+      "pec",
+      "circuits"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB050",
+    "question": "What does the BS Mathematics program cover?",
+    "answer": "BS Mathematics is a 4-year degree covering calculus, linear algebra, differential equations, probability and statistics, numerical computing, real and complex analysis, and research applications.",
+    "topic": "Programs",
+    "keywords": [
+      "mathematics",
+      "maths",
+      "math",
+      "bsm",
+      "calculus",
+      "statistics",
+      "algebra"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB051",
+    "question": "What does the BBA program cover?",
+    "answer": "Bachelor of Business Administration (BBA) is a 4-year degree covering accounting, finance, marketing, human resource management, entrepreneurship, business analytics, and strategy.",
+    "topic": "Programs",
+    "keywords": [
+      "bba",
+      "business",
+      "administration",
+      "management",
+      "finance",
+      "marketing",
+      "accounting"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB052",
+    "question": "Does Namal University offer MS or PhD programs?",
+    "answer": "Namal's primary published offerings focus on four 4-year undergraduate programs (BS CS, BS EE, BS Mathematics, and BBA). Contact the Admissions Office or check namal.edu.pk for any newly launched graduate programs.",
+    "topic": "Programs",
+    "keywords": [
+      "ms",
+      "mphil",
+      "phd",
+      "masters",
+      "graduate",
+      "postgraduate"
+    ],
+    "node": "admissions",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB053",
+    "question": "What is the medium of instruction at Namal University?",
+    "answer": "English is the official medium of instruction, coursework, examinations, and project documentation across all programs at Namal University.",
+    "topic": "Programs",
+    "keywords": [
+      "medium",
+      "instruction",
+      "language",
+      "english",
+      "urdu",
+      "teaching"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB054",
+    "question": "How long is each undergraduate degree program?",
+    "answer": "All four undergraduate programs (BS CS, BS EE, BS Mathematics, and BBA) are 4-year full-time degrees spanning 8 regular semesters (Fall and Spring each year).",
+    "topic": "Programs",
+    "keywords": [
+      "duration",
+      "years",
+      "semesters",
+      "length",
+      "degree",
+      "time"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB055",
+    "question": "Is a Final Year Project (FYP) required to graduate?",
+    "answer": "Yes, undergraduate students complete a supervised Final Year Project (FYP) / Capstone project during their final year, including proposal, implementation, thesis/report, and defense.",
+    "topic": "Programs",
+    "keywords": [
+      "fyp",
+      "final",
+      "year",
+      "project",
+      "capstone",
+      "thesis",
+      "defense"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB056",
+    "question": "Is an internship mandatory during the degree?",
+    "answer": "Most undergraduate programs include a required or strongly recommended summer internship to build industry experience before graduation. Check your department handbook for exact credit requirements.",
+    "topic": "Programs",
+    "keywords": [
+      "internship",
+      "summer",
+      "industry",
+      "training",
+      "experience",
+      "mandatory"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB057",
+    "question": "How can I pay my university fee challan?",
+    "answer": "Generate your fee challan from the E-Portal and pay through the designated bank branches or online banking/1Bill as specified on the voucher. Keep your payment receipt for Finance Office verification.",
+    "topic": "Fees",
+    "keywords": [
+      "challan",
+      "voucher",
+      "bank",
+      "pay",
+      "payment",
+      "online",
+      "1bill",
+      "fee"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB058",
+    "question": "What happens if I pay my semester fee late?",
+    "answer": "Late fee payment may incur a daily/fixed late payment surcharge and can hold course registration, exam roll-number slip, or transcript issuance until dues are cleared. Contact Finance Office early if facing hardship.",
+    "topic": "Fees",
+    "keywords": [
+      "late",
+      "fine",
+      "surcharge",
+      "overdue",
+      "delay",
+      "fee",
+      "penalty"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB059",
+    "question": "What is the tuition fee refund policy on withdrawal?",
+    "answer": "Fee refunds for newly admitted students follow HEC refund timelines (100% up to 7th day, 50% from 8th to 15th day, no tuition refund after 15th day of classes; admission fee is non-refundable). Confirm exact dates with Finance.",
+    "topic": "Fees",
+    "keywords": [
+      "refund",
+      "withdrawal",
+      "cancel",
+      "admission",
+      "return",
+      "money",
+      "fee"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB060",
+    "question": "How do I get my security deposit refunded after graduation or leaving?",
+    "answer": "Submit a completed University Clearance Form (signed by Library, Labs, Hostel, Finance, and Department) to the Finance Office. The refundable admission and hostel security deposits are refunded after deducting any pending dues.",
+    "topic": "Fees",
+    "keywords": [
+      "security",
+      "deposit",
+      "refund",
+      "clearance",
+      "leaving",
+      "graduation"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB061",
+    "question": "Is the hostel fee included in the tuition fee?",
+    "answer": "No, hostel accommodation and mess charges are billed separately from the tuition fee. Tuition is Rs. 525,000 per year while hostel fee is Rs. 30,000 (male) or Rs. 20,000 (female) per year plus security.",
+    "topic": "Fees",
+    "keywords": [
+      "hostel",
+      "included",
+      "tuition",
+      "separate",
+      "total",
+      "fee"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB062",
+    "question": "Are there extra charges for repeating a course or taking summer courses?",
+    "answer": "Repeating a course or enrolling in a summer semester may involve per-credit-hour or course registration charges as notified by the Finance Office and Registrar each term.",
+    "topic": "Fees",
+    "keywords": [
+      "repeat",
+      "summer",
+      "course",
+      "extra",
+      "fee",
+      "charge",
+      "credit"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB063",
+    "question": "Can I sit in final exams if my fee dues are pending?",
+    "answer": "Students must clear all outstanding tuition, hostel, and library dues before final examinations; unpaid balances can block exam clearance or result release.",
+    "topic": "Fees",
+    "keywords": [
+      "dues",
+      "pending",
+      "exam",
+      "sit",
+      "block",
+      "fee",
+      "clearance"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB064",
+    "question": "Does the Elite 90 Scholarship cover hostel and mess fees?",
+    "answer": "No, the Elite 90 Scholarship covers 100% of tuition fees only. Other charges such as exam/lab fee, admission fee, hostel fee, and mess expenses remain payable.",
+    "topic": "Scholarships",
+    "keywords": [
+      "elite",
+      "90",
+      "hostel",
+      "mess",
+      "cover",
+      "tuition",
+      "scholarship"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB065",
+    "question": "What documents are needed for the Need Cum Merit Scholarship?",
+    "answer": "You typically need the financial support application form, family income proof (salary slips/tax returns), utility bills, bank statements, fee receipts of siblings, rent/property proof, and CNIC copies.",
+    "topic": "Scholarships",
+    "keywords": [
+      "need",
+      "documents",
+      "income",
+      "proof",
+      "salary",
+      "utility",
+      "scholarship",
+      "form"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB066",
+    "question": "Can I apply for external scholarships like HEC, PEEF, or Honhaar?",
+    "answer": "Yes, eligible students may apply for external scholarships such as HEC Need-Based, PEEF, Honhaar Scholarship, and other government/NGO programs when announced by SSO.",
+    "topic": "Scholarships",
+    "keywords": [
+      "external",
+      "hec",
+      "peef",
+      "honhaar",
+      "ehsaas",
+      "government",
+      "scholarship"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB067",
+    "question": "What happens if my CGPA drops below the scholarship requirement?",
+    "answer": "If your CGPA falls below 2.75 (Elite 90) or 2.20 (Need Cum Merit), or attendance drops below 75%, your scholarship may be put on warning, reduced, or suspended subject to Scholarship Committee review.",
+    "topic": "Scholarships",
+    "keywords": [
+      "drop",
+      "low",
+      "cgpa",
+      "lose",
+      "suspended",
+      "restore",
+      "scholarship"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB068",
+    "question": "When do I apply for financial aid or scholarships?",
+    "answer": "New applicants apply for scholarships along with or immediately after submitting their admission application before the notified deadline. Current students can contact SSO during financial aid review windows.",
+    "topic": "Scholarships",
+    "keywords": [
+      "apply",
+      "when",
+      "deadline",
+      "financial",
+      "aid",
+      "scholarship"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB069",
+    "question": "Is a scholarship renewable every year?",
+    "answer": "Yes, scholarships are reviewed annually/per semester and continue for all four years provided the student maintains required CGPA, 75% attendance, and satisfactory disciplinary conduct.",
+    "topic": "Scholarships",
+    "keywords": [
+      "renew",
+      "renewable",
+      "every",
+      "year",
+      "continue",
+      "scholarship"
+    ],
+    "node": "finance",
+    "source": "https://namal.edu.pk/scholarships"
+  },
+  {
+    "id": "KB070",
+    "question": "Who can help me with scholarship queries on campus?",
+    "answer": "Visit the Student Support Office (SSO) in the Administration Block (Ext. 130) or coordinate with the Finance Office for scholarship disbursement and counselling.",
+    "topic": "Scholarships",
+    "keywords": [
+      "contact",
+      "help",
+      "office",
+      "counselling",
+      "scholarship",
+      "sso"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB071",
+    "question": "How do I apply for hostel allotment?",
+    "answer": "Apply for hostel accommodation through the online portal or Student Support Office after receiving your admission offer. Allotment is subject to availability and hostel rules.",
+    "topic": "Hostel",
+    "keywords": [
+      "apply",
+      "allotment",
+      "room",
+      "booking",
+      "hostel",
+      "form"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB072",
+    "question": "What are the hostel curfew and gate timings?",
+    "answer": "Hostel residents must follow the closing and entry timings notified by the Hostel Warden each semester. Late entry requires prior written permission from the warden.",
+    "topic": "Hostel",
+    "keywords": [
+      "curfew",
+      "timing",
+      "night",
+      "gate",
+      "late",
+      "entry",
+      "hostel",
+      "time"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB073",
+    "question": "Are mess charges included in the annual hostel fee?",
+    "answer": "No, mess/dining expenses are separate from the annual hostel accommodation fee and are billed based on monthly mess usage as managed by the hostel mess committee.",
+    "topic": "Hostel",
+    "keywords": [
+      "mess",
+      "food",
+      "charges",
+      "bill",
+      "hostel",
+      "included",
+      "khana"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/fee-structure"
+  },
+  {
+    "id": "KB074",
+    "question": "Are electrical appliances like heaters or iron allowed in hostel rooms?",
+    "answer": "High-wattage personal appliances such as electric heaters, stoves, and immersion rods are generally prohibited for safety reasons. Check the Hostel Handbook for approved items.",
+    "topic": "Hostel",
+    "keywords": [
+      "heater",
+      "iron",
+      "appliance",
+      "electricity",
+      "rules",
+      "hostel",
+      "allowed"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB075",
+    "question": "Can visitors or parents stay inside the hostel?",
+    "answer": "Parents and guests may visit designated visitor areas during official visiting hours only. Overnight stays by unauthorized guests inside student rooms are strictly prohibited.",
+    "topic": "Hostel",
+    "keywords": [
+      "visitor",
+      "guest",
+      "parents",
+      "family",
+      "stay",
+      "hostel",
+      "allowed"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB076",
+    "question": "How do I get a hostel leave pass or go home for the weekend?",
+    "answer": "Submit a hostel leave request through the warden's office/designated procedure before leaving for the weekend or holidays, especially for female hostel residents as per safety policy.",
+    "topic": "Hostel",
+    "keywords": [
+      "leave",
+      "pass",
+      "weekend",
+      "home",
+      "permission",
+      "hostel",
+      "outpass"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB077",
+    "question": "Is laundry and backup generator power available at the hostels?",
+    "answer": "Yes, the Chagda hostels provide laundry facilities, backup generator power during outages, Wi-Fi, mess, gym, and 24/7 security.",
+    "topic": "Hostel",
+    "keywords": [
+      "laundry",
+      "generator",
+      "power",
+      "backup",
+      "electricity",
+      "facilities",
+      "hostel"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB078",
+    "question": "Who is responsible for hostel complaints and maintenance?",
+    "answer": "Report plumbing, electrical, Wi-Fi, furniture, or cleanliness issues to the Hostel Superintendent or Warden office at Chagda Hostels.",
+    "topic": "Hostel",
+    "keywords": [
+      "warden",
+      "complaint",
+      "maintenance",
+      "repair",
+      "issue",
+      "hostel",
+      "room"
+    ],
+    "node": "hostel",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB079",
+    "question": "Is the campus-to-hostel shuttle free?",
+    "answer": "Yes, a free university shuttle service runs between the main campus and the Chagda hostels on scheduled timings during class days.",
+    "topic": "Transport",
+    "keywords": [
+      "shuttle",
+      "free",
+      "hostel",
+      "campus",
+      "bus",
+      "transport"
+    ],
+    "node": "transport",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB080",
+    "question": "How do day scholars get transport from Mianwali city?",
+    "answer": "Day scholars residing in Mianwali city can use the university's dedicated bus service. Check with the Transport Office/Admin Block for active pickup points, route timings, and pass registration.",
+    "topic": "Transport",
+    "keywords": [
+      "day",
+      "scholar",
+      "mianwali",
+      "city",
+      "pickup",
+      "route",
+      "bus",
+      "pass"
+    ],
+    "node": "transport",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB081",
+    "question": "Is there weekend transport between Chagda hostels and Mianwali city?",
+    "answer": "Yes, a weekend transport service operates from Chagda hostels to facilitate students visiting Mianwali city or traveling home.",
+    "topic": "Transport",
+    "keywords": [
+      "weekend",
+      "saturday",
+      "sunday",
+      "chagda",
+      "city",
+      "bus",
+      "transport"
+    ],
+    "node": "transport",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB082",
+    "question": "Where can I check the updated bus timetable?",
+    "answer": "Updated shuttle and day-scholar bus schedules are circulated via official student email, notice boards, and the Transport Stop/Admin Block.",
+    "topic": "Transport",
+    "keywords": [
+      "timetable",
+      "schedule",
+      "timing",
+      "bus",
+      "shuttle",
+      "transport"
+    ],
+    "node": "transport",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB083",
+    "question": "What are the library opening hours?",
+    "answer": "The library remains open on weekdays during regular university hours (check the library notice board or library.namal.edu.pk for extended exam-week timings and weekend access).",
+    "topic": "Library",
+    "keywords": [
+      "library",
+      "timing",
+      "hours",
+      "open",
+      "close",
+      "exam",
+      "weekend"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB084",
+    "question": "How do I access the HEC Digital Library and Turnitin?",
+    "answer": "HEC Digital Library resources are accessible via the campus network/Wi-Fi. For Turnitin plagiarism checks or research database access, contact library@namal.edu.pk or your thesis supervisor.",
+    "topic": "Library",
+    "keywords": [
+      "hec",
+      "digital",
+      "turnitin",
+      "plagiarism",
+      "journal",
+      "research",
+      "library"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB085",
+    "question": "What happens if I lose or damage a library book?",
+    "answer": "If a borrowed book is lost or damaged beyond repair, you must either replace it with the same/latest edition or pay the replacement cost plus any applicable fine as decided by the librarian.",
+    "topic": "Library",
+    "keywords": [
+      "lost",
+      "damage",
+      "missing",
+      "book",
+      "replace",
+      "fine",
+      "library"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB086",
+    "question": "What is the difference between general issue books and Book Bank books?",
+    "answer": "Students can borrow up to 5 general books for 14 days (Rs. 10/day overdue fine), plus up to 2 textbook Bank books issued for the entire semester.",
+    "topic": "Library",
+    "keywords": [
+      "book",
+      "bank",
+      "general",
+      "difference",
+      "limit",
+      "semester",
+      "borrow"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB087",
+    "question": "Do I need library clearance before graduating?",
+    "answer": "Yes, you must return all borrowed books, clear any overdue fines, and obtain a Library Clearance signature on your final University Clearance Form.",
+    "topic": "Library",
+    "keywords": [
+      "clearance",
+      "graduate",
+      "return",
+      "books",
+      "library",
+      "sign"
+    ],
+    "node": "library",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB088",
+    "question": "How do I get my official Namal university email account?",
+    "answer": "Official student email credentials are issued by the IT Support Centre (ITSC) after admission registration. For activation or login issues, visit ITSC or email ITSC@namal.edu.pk (Ext. 166).",
+    "topic": "IT and SSO",
+    "keywords": [
+      "official",
+      "email",
+      "account",
+      "activate",
+      "student",
+      "itsc",
+      "login"
+    ],
+    "node": "itsc",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB089",
+    "question": "How do I use the E-Portal for courses, attendance, and grades?",
+    "answer": "Log in at eportal.namal.edu.pk with your student credentials to view course registration, attendance percentage, fee challans, timetables, and semester grades.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "eportal",
+      "lms",
+      "course",
+      "registration",
+      "grades",
+      "attendance",
+      "portal"
+    ],
+    "node": "itsc",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB090",
+    "question": "What should I do if I lose my student ID card?",
+    "answer": "Report the loss immediately to the Student Support Office (SSO), submit a duplicate ID card application form along with the required replacement fee receipt, and collect your new card.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "lost",
+      "student",
+      "id",
+      "card",
+      "duplicate",
+      "replace",
+      "sso"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB091",
+    "question": "How can I get a bonafide certificate or enrollment verification letter?",
+    "answer": "Submit a request at the Student Support Office (SSO) in the Administration Block (Ext. 130) with your student ID and registration details. Processing typically takes a few working days.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "bonafide",
+      "certificate",
+      "enrollment",
+      "verification",
+      "letter",
+      "sso"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB092",
+    "question": "What are the rules for using computer labs?",
+    "answer": "Food and drinks are not allowed inside computer labs. Do not install unauthorized software, tamper with hardware, or leave personal accounts signed in. Report faults to lab staff or ITSC.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "lab",
+      "computer",
+      "rules",
+      "food",
+      "software",
+      "usb",
+      "itsc"
+    ],
+    "node": "labs",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB093",
+    "question": "How do I request a character certificate or official transcript?",
+    "answer": "Apply for official transcripts, degree verification, or character certificates through the Controller of Examinations / Registrar Office (exams@namal.edu.pk, Ext. 105 or 131) after clearing applicable fees.",
+    "topic": "IT and SSO",
+    "keywords": [
+      "character",
+      "transcript",
+      "certificate",
+      "degree",
+      "verification",
+      "exam"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB094",
+    "question": "What is the grading scale and GPA system at Namal?",
+    "answer": "Namal uses a 4.00 GPA scale with letter grades from A/A+ down to F. Semester GPA (SGPA) reflects one term while CGPA tracks cumulative performance across all completed credit hours.",
+    "topic": "Academics",
+    "keywords": [
+      "grading",
+      "scale",
+      "gpa",
+      "cgpa",
+      "sgpa",
+      "letter",
+      "grade",
+      "system"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB095",
+    "question": "What is the minimum CGPA required to graduate?",
+    "answer": "A minimum CGPA of 2.00 along with completion of all required degree credit hours, core courses, and Final Year Project is required for graduation.",
+    "topic": "Academics",
+    "keywords": [
+      "minimum",
+      "cgpa",
+      "graduation",
+      "degree",
+      "complete",
+      "requirement"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB096",
+    "question": "How do I add or drop a course at the start of a semester?",
+    "answer": "Students can add or drop courses during the official Add/Drop window listed in the academic calendar using the E-Portal and with advisor/department approval.",
+    "topic": "Academics",
+    "keywords": [
+      "add",
+      "drop",
+      "course",
+      "swap",
+      "change",
+      "semester",
+      "eportal"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB097",
+    "question": "Can I withdraw from a course after the Add/Drop deadline?",
+    "answer": "Yes, course withdrawal is permitted within the official withdrawal deadline and appears as a 'W' grade on the transcript without affecting your GPA. Tuition is normally not refunded after the deadline.",
+    "topic": "Academics",
+    "keywords": [
+      "withdraw",
+      "withdrawal",
+      "w",
+      "grade",
+      "course",
+      "deadline"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB098",
+    "question": "What happens if I fail a course or want to improve a grade?",
+    "answer": "Failed core courses must be repeated when offered again. Students may also repeat courses with low grades according to university repeat/improvement policy to raise their CGPA.",
+    "topic": "Academics",
+    "keywords": [
+      "fail",
+      "repeat",
+      "improve",
+      "improvement",
+      "grade",
+      "course",
+      "retake"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB099",
+    "question": "Can I freeze or defer a semester?",
+    "answer": "Yes, students may apply for a semester freeze before classes or within the notified deadline for genuine medical or personal reasons, subject to Registrar and department approval.",
+    "topic": "Academics",
+    "keywords": [
+      "freeze",
+      "defer",
+      "semester",
+      "break",
+      "pause",
+      "leave"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB100",
+    "question": "What if I miss a midterm or final exam due to a medical emergency?",
+    "answer": "Inform your instructor and Examination Office immediately with authentic medical documentation/hospital records. A makeup/retake exam is allowed only with formal approval for verified emergencies.",
+    "topic": "Academics",
+    "keywords": [
+      "miss",
+      "missed",
+      "makeup",
+      "retake",
+      "medical",
+      "emergency",
+      "exam"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB101",
+    "question": "Can I request rechecking or re-evaluation of my exam paper?",
+    "answer": "Yes, submit a paper rechecking/grade review application to the Examination Office within the specified deadline after result declaration, along with the notified rechecking fee.",
+    "topic": "Academics",
+    "keywords": [
+      "recheck",
+      "rechecking",
+      "re-evaluation",
+      "paper",
+      "review",
+      "exam",
+      "marks"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB102",
+    "question": "What is the policy on plagiarism and cheating in exams?",
+    "answer": "Namal enforces strict academic integrity. Plagiarism, copying assignments, or cheating in exams can result in zero marks, course failure (F), academic probation, or expulsion depending on severity.",
+    "topic": "Academics",
+    "keywords": [
+      "plagiarism",
+      "cheating",
+      "integrity",
+      "copy",
+      "unfair",
+      "means",
+      "exam"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB103",
+    "question": "How many credit hours can a student take per semester?",
+    "answer": "A regular undergraduate semester load is typically 15 to 18 credit hours, depending on the program roadmap. Students on warning or probation may have a reduced credit-hour cap.",
+    "topic": "Academics",
+    "keywords": [
+      "credit",
+      "hour",
+      "load",
+      "maximum",
+      "minimum",
+      "semester",
+      "courses"
+    ],
+    "node": "academic_block",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB104",
+    "question": "Where can I find the academic calendar?",
+    "answer": "The academic calendar with semester start dates, Add/Drop windows, midterms, finals, and holidays is published on namal.edu.pk and shared via official student email before each term.",
+    "topic": "Academics",
+    "keywords": [
+      "academic",
+      "calendar",
+      "dates",
+      "semester",
+      "holiday",
+      "midterm",
+      "final"
+    ],
+    "node": "exams",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB105",
+    "question": "Is there a cafeteria or dining place on campus?",
+    "answer": "Yes, Namal has an on-campus cafeteria and tuck shop offering meals, snacks, and beverages for students, faculty, and visitors during campus hours.",
+    "topic": "Campus Life",
+    "keywords": [
+      "cafeteria",
+      "canteen",
+      "tuck",
+      "shop",
+      "food",
+      "lunch",
+      "tea",
+      "dining"
+    ],
+    "node": "cafeteria",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB106",
+    "question": "Are there prayer or mosque facilities on campus?",
+    "answer": "Yes, dedicated mosque/prayer areas are available on campus and near the hostels for daily prayers and Friday congregations.",
+    "topic": "Campus Life",
+    "keywords": [
+      "mosque",
+      "masjid",
+      "prayer",
+      "namaz",
+      "jumma",
+      "friday"
+    ],
+    "node": "cafeteria",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB107",
+    "question": "What is Namal's anti-ragging and anti-harassment policy?",
+    "answer": "Namal has a zero-tolerance policy toward ragging, bullying, and harassment. Any incident can be reported confidentially to the Disciplinary/Anti-Harassment Committee or Student Support Office.",
+    "topic": "Campus Life",
+    "keywords": [
+      "ragging",
+      "harassment",
+      "bullying",
+      "complaint",
+      "safety",
+      "discipline",
+      "policy"
+    ],
+    "node": "sso",
+    "source": "https://namal.edu.pk/ckEditorImages/uploads/handbooks/Student_HandBook_2026_27_V3.pdf"
+  },
+  {
+    "id": "KB108",
+    "question": "Does Namal have student societies and clubs?",
+    "answer": "Yes, students run active societies across technology/coding, IEEE/engineering, debate, literature, drama, sports, welfare, and community service. Recruitment opens during Orientation and Fall semester.",
+    "topic": "Campus Life",
+    "keywords": [
+      "society",
+      "societies",
+      "club",
+      "clubs",
+      "debate",
+      "coding",
+      "ieee",
+      "drama"
+    ],
+    "node": "cafeteria",
+    "source": "https://namal.edu.pk/facilities"
+  },
+  {
+    "id": "KB109",
+    "question": "What are the official university office hours?",
+    "answer": "Administrative offices operate Monday to Friday, 9:00 AM to 5:00 PM (with a break for Friday prayer). Confirm any Ramadan or semester-break schedule changes via official email.",
+    "topic": "Contact",
+    "keywords": [
+      "office",
+      "hours",
+      "timing",
+      "open",
+      "friday",
+      "saturday",
+      "admin",
+      "time"
+    ],
+    "node": "admin_block",
+    "source": "https://namal.edu.pk/faqs"
+  },
+  {
+    "id": "KB110",
+    "question": "How far is Namal University from Islamabad and Lahore?",
+    "answer": "Namal University is located at 30 km Talagang Road, Mianwali near Namal Lake — roughly 60 km from the CPEC Kot Belian interchange and about 100 km from the M-2 Balkassar interchange, connecting to Islamabad and Lahore.",
+    "topic": "Contact",
+    "keywords": [
+      "islamabad",
+      "lahore",
+      "distance",
+      "far",
+      "drive",
+      "motorway",
+      "route",
+      "travel"
+    ],
+    "node": "main_gate",
+    "source": "https://namal.edu.pk/faqs"
+  }
+]
