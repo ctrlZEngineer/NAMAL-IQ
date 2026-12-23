@@ -1,7 +1,5 @@
 <div align="center">
 
-# NAMAL IQ
-
 <h1>NAMAL IQ</h1>
 
 <p><strong>A Locally Hosted Campus Helpdesk Built on Data Structures &amp; Algorithms</strong></p>
