@@ -1,0 +1,3 @@
+Copy Namal campus photos (.jpg .jpeg .png .webp) into this folder,
+then refresh the page. They rotate every 9 seconds.
+Without photos a light sandstone gradient is shown.

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NAMAL IQ | Namal University</title>
+  <link rel="stylesheet" href="/static/style.css?v=3">
+</head>
+<body>
+  <div id="background"></div>
+  <header>
+    <div class="brand">
+      <img src="/static/namal-logo.png" alt="Namal University Crest" class="brand-logo">
+      <div class="brand-text">
+        <strong>NAMAL IQ</strong>
+        <span>Namal University, Mianwali</span>
+      </div>
+    </div>
+    <nav>
+      <button data-view="help" class="active">Student Helpdesk</button>
+      <button data-view="admin">Admin &amp; Queues</button>
+      <button data-view="kb">Knowledge Base</button>
+      <button data-view="dsa">Live DSA &amp; Benchmark</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="help" class="view">
+      <div class="two">
+        <div class="card">
+          <h2>How can we help?</h2>
+          <div id="chat" aria-live="polite"></div>
+          <form id="ask-form">
+            <input id="question" list="suggestions" maxlength="300" placeholder="Ask about admissions, fees, hostels..." autocomplete="off" required>
+            <datalist id="suggestions"></datalist>
+            <button class="primary">Ask</button>
+          </form>
+        </div>
+        <aside>
+          <div class="card">
+            <h3>Browse topics</h3>
+            <div id="topics" class="chips"></div>
+            <div id="topic-questions"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="login" class="view" hidden>
+      <form id="login-form" class="card narrow">
+        <h2>Admin login</h2>
+        <label>User ID <input id="user-id" required></label>
+        <label>Password <input id="password" type="password" required></label>
+        <button class="primary">Log in</button>
+        <p id="login-message" class="error"></p>
+      </form>
+    </section>
+
+    <section id="admin" class="view" hidden>
+      <div class="card">
+        <h2>Unanswered questions</h2>
+        <button id="undo">Undo last action</button> <button class="logout">Log out</button>
+        <h3>Priority order (answer these first)</h3>
+        <table><thead><tr><th>Priority</th><th>Question</th><th>Asked</th><th></th></tr></thead><tbody id="priority"></tbody></table>
+        <h3>Arrival order (first in, first out)</h3>
+        <ol id="queue"></ol>
+        <h3>Action history</h3>
+        <ul id="history"></ul>
+      </div>
+    </section>
+
+    <section id="kb" class="view" hidden>
+      <form id="record-form" class="card">
+        <h2 id="form-title">Add Q&amp;A</h2>
+        <label>Question <input id="f-question" minlength="5" maxlength="300" required></label>
+        <label>Answer <textarea id="f-answer" rows="4" maxlength="2000" required></textarea></label>
+        <label>Category / topic <input id="f-topic" minlength="2" maxlength="60" required></label>
+        <label>Keywords (comma separated) <input id="f-keywords"></label>
+        <label>Related office <select id="f-node"></select></label>
+        <label>Source link <input id="f-source" maxlength="300"></label>
+        <button class="primary">Save</button> <button type="button" id="clear-form">Clear</button>
+      </form>
+      <div class="card">
+        <h2>Knowledge base</h2>
+        <button id="undo-kb">Undo last action</button> <button class="logout">Log out</button>
+        <input id="filter" placeholder="Filter records">
+        <table><thead><tr><th>ID</th><th>Question</th><th>Topic</th><th></th></tr></thead><tbody id="records"></tbody></table>
+      </div>
+    </section>
+
+    <section id="dsa" class="view" hidden>
+      <div class="card">
+        <h2>Live data structures</h2>
+        <button id="refresh-dsa">Refresh</button>
+        <div id="states" class="grid"></div>
+      </div>
+      <div class="card">
+        <h2>Benchmark</h2>
+        <p>Time in milliseconds on temporary test data.</p>
+        <button id="run-benchmark" class="primary">Run benchmark</button>
+        <div id="benchmark"></div>
+      </div>
+    </section>
+  </main>
+  <p id="toast" role="status" hidden></p>
+  <footer>Information is taken from namal.edu.pk. Confirm deadlines and fees with the university.</footer>
+  <script src="/static/js/common.js?v=3"></script>
+  <script src="/static/js/helpdesk.js?v=3"></script>
+  <script src="/static/js/admin.js?v=3"></script>
+  <script src="/static/js/dsa.js?v=3"></script>
+</body>
+</html>

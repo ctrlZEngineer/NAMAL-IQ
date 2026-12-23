@@ -1,0 +1,71 @@
+/* Light Namal theme: forest green + sandstone */
+:root {
+  --green: #1f5b3a;
+  --green-dark: #143d27;
+  --ochre: #b9853f;
+  --sand: #f4ecdd;
+  --text: #1d241f;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; color: var(--text); }
+
+/* Crystal-clear background photo on every view */
+#background {
+  position: fixed; inset: 0; z-index: -1;
+  background-color: #eadbbd;
+  background-image: url("/static/images/namal-hostel-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1.2s;
+}
+
+header { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center;
+  padding: 12px 24px; background: rgba(255, 253, 248, 0.94); border-bottom: 4px solid var(--ochre); }
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.brand-logo {
+  height: 54px;
+  width: auto;
+  display: block;
+  flex-shrink: 0;
+}
+.brand-text { display: flex; flex-direction: column; }
+.brand strong { display: block; font: 700 1.65rem Georgia, serif; color: var(--green-dark); letter-spacing: 0.02em; }
+.brand span { color: #6b5226; font-weight: 500; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+main { max-width: 1150px; margin: 20px auto; padding: 0 16px; }
+
+button, input, select, textarea { font: inherit; border-radius: 8px; }
+button { padding: 7px 13px; border: 1px solid var(--green); background: #fff; color: var(--green-dark); cursor: pointer; }
+button:hover { background: var(--sand); }
+button.primary, nav button.active { background: var(--green); color: #fff; }
+input, select, textarea { padding: 8px 10px; border: 1px solid #a99c82; background: #fff; color: var(--text); max-width: 100%; }
+label { display: block; margin: 8px 0; }
+label input, label select, label textarea { display: block; width: 100%; }
+
+.card { background: rgba(255, 253, 248, 0.92); border: 1px solid #e0d3b8; border-radius: 14px;
+  padding: 18px 20px; margin-bottom: 18px; box-shadow: 0 4px 18px rgba(30, 25, 15, 0.14); overflow-x: auto; }
+.narrow { max-width: 380px; margin: 40px auto; }
+h2, h3 { margin: 0 0 10px; color: var(--green-dark); font-family: Georgia, serif; }
+.two { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; align-items: start; }
+@media (max-width: 800px) { .two { grid-template-columns: 1fr; } }
+
+#chat { min-height: 260px; max-height: 55vh; overflow-y: auto; margin-bottom: 12px; }
+.message { padding: 10px 14px; border-radius: 12px; margin: 8px 0; overflow-wrap: anywhere; }
+.mine { background: var(--green); color: #fff; margin-left: 18%; }
+.bot { background: var(--sand); margin-right: 8%; }
+.message small { display: block; margin-top: 6px; color: #5b5242; }
+#ask-form { display: flex; gap: 8px; }
+#ask-form input { flex: 1; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.link { display: block; text-align: left; width: 100%; margin-top: 6px; border-color: #e0d3b8; }
+
+table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #e0d3b8; vertical-align: top; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+.state { background: var(--sand); border-radius: 10px; padding: 10px 12px; min-width: 0; }
+pre { margin: 0; max-height: 200px; overflow: auto; white-space: pre-wrap; font-size: 0.85rem; }
+.error { color: #9b1c1c; }
+#toast { position: fixed; bottom: 16px; right: 16px; background: var(--green-dark); color: #fff; padding: 10px 16px; border-radius: 8px; }
+footer { text-align: center; padding: 16px; font-size: 0.85rem; background: rgba(255, 253, 248, 0.92); }
